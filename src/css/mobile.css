@@ -1,0 +1,43 @@
+.product{
+    width: 70%;
+   
+    background-color: #5d009b;
+    margin: 50px auto;
+    border-radius: 16px;
+    padding: 20px;
+    h1{
+        color: whitesmoke;
+        font-family: Playwrite DE SAS;
+        text-align: center;
+        text-transform: capitalize;
+        opacity: 0.8;
+    }
+    p{
+        color: whitesmoke;
+        font-family: Playwrite DE SAS;
+        text-align: center;
+        text-transform: capitalize;
+        opacity: 0.8;
+    }
+    a{
+        display: block;
+        text-decoration: none;
+        color: whitesmoke;
+        font-family: Playwrite DE SAS;
+        margin: 10px auto;
+        padding: 0px 10px;
+        background-color: green;
+        width: fit-content;
+        height: 30px;
+        line-height: 30px;
+        text-transform: capitalize;
+        opacity: 0.8;
+    }
+    img{
+        width: 65%;
+        height: 40%;
+        display: block;
+        margin: 15px auto;
+        border-radius: 16px;
+    }
+}
