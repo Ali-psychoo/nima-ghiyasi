@@ -3,3 +3,26 @@
     padding: 0;
     box-sizing: border-box;
 }
+@font-face {
+    font-family: yekan;
+    src: url(../fonts/Yekan.ttf);
+}
+
+&.swiper-rtl .swiper-button-prev, &.swiper-rtl~.swiper-button-prev, &~.swiper-button-next, .swiper-button-next {
+
+    svg{
+        width: 20px;
+        height: 20px;
+        
+    }
+}
+
+    &.swiper-rtl .swiper-button-next, &.swiper-rtl~.swiper-button-next, &~.swiper-button-prev, .swiper-button-prev {
+        svg{
+        width: 20px;
+        height: 20px;
+    }
+    }
+ 
+  
+    

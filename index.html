@@ -3,19 +3,102 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>ilam-Bet</title>
     <link rel="stylesheet" href="./src/css/main.css" />
+    <link rel="stylesheet" href="./src/swiper/swiper-bundle.min.css" />
   </head>
   <body>
+    <!-- #region wrapper-->
     <div class="wrapper">
+      <!-- #region menu-->
       <div class="menu">
         <nav class="menu-item">
-          <a href="#" class="menu-link">home</a>
-          <a href="#" class="menu-link">gallery</a>
-          <a href="#" class="menu-link">music</a>
-          <a href="#" class="menu-link">about</a>
+          <a href="#" class="menu-link">nima</a>
+          <a href="#" class="menu-link">shima</a>
+          <a href="#" class="menu-link">ziba</a>
+          <a href="#" class="menu-link">jessi</a>
         </nav>
       </div>
+      <!-- #endregion menu -->
+      <!-- #region slider-->
+      <div class="slider">
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide"><img src="src/images/image-3.jpg" alt="image-1"></div>
+            <div class="swiper-slide"><img src="./src/images/image-4.jpg" alt="image-2"></div>
+            <div class="swiper-slide"><img src="./src/images/image-5.jpg" alt=""></div>
+            <div class="swiper-slide"><img src="./src/images/image-6.jpg" alt=""></div>
+            <div class="swiper-slide"><img src="./src/images/image-7.jpg" alt=""></div>
+            <div class="swiper-slide"><img src="./src/images/image-8.jpg" alt=""></div>
+            <div class="swiper-slide"><img src="./src/images/image-9.jpg" alt=""></div>
+            <div class="swiper-slide"><img src="./src/images/image-10.jpg" alt=""></div>
+          </div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+      <!-- #endregion slider -->
+       <!-- #region product-->
+        <div class="product">
+          <div class="product-item">
+            
+            <h1>نیما غیاثی</h1>
+            <p>این کص مادر زاده ی ایلام هستش قراره از این به بعد فایل هاشو توی سایت بزاریم و لذت ببریم
+              &#128514;
+            </p>
+            <img src="./src/images/image-5.jpg" alt="">
+            <a href="#">read-more</a>
+          </div>
+          <div class="product-item">
+            
+            <h1>! دزد شارژ ایرانسل </h1>
+            <p>این کص مادر ننه کیر دزد 24 ای توی تلگرام با دخترای 14 ساله سکس کال میکنه و ازشون شارژ میدزده ..خیلی مادرت جندس اقا ایلام</p>
+            <img src="./src/images/هئشلث-11.jpg" alt="">
+            <a href="#">read-more</a>
+          </div>
+
+          <div class="product-item">
+            
+            <h1>نیما تیک تاکر</h1>
+            <p>نیما غیاثی ملقب به نیما سکس کالی بهش سلطان دابسمش بهش میگن..هر موقع یوبوست داشتید میتونید ویدیو های نیما رو ببینید و از خنده برینیییید &#128514;</p>
+            <video src="./src/video/video-1.mp4" muted loop controls autoplay></video>
+            <a href="#">read-more</a>
+          </div>
+
+          <div class="product-item">
+            
+            <h1>نیما سرلاک</h1>
+            <p>نیمای مامان چوعه سو با این که در دهات شیخ مکان در میان هزاران گاو های زیبا به دنیا اومده 
+              بهش بجای شیر گاو زیبا شیر سرلاک میدادن واسه همینه زیبا نمیتونه بهش بگه شیر گاوای حیاطمون حرومت &#128514;
+            </p>
+            <img src="./src/images/image-4.jpg" alt="">
+            <a href="#">read-more</a>
+          </div>
+        </div>
+        <!-- #endregion product-->
+         <div class="coming"><h1>coming soon ..</h1></div>
     </div>
+    <!-- #endregion wrapper -->
+    <script src="./src/swiper/swiper-bundle.min.js"></script>
+
+    <script>
+    var swiper = new Swiper(".mySwiper", {
+      spaceBetween: 0,
+      centeredSlides: true,
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+  </script>
   </body>
 </html>
