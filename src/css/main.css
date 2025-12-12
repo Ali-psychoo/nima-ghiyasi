@@ -1,8 +1,4 @@
 @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Playwrite+DE+SAS:wght@100..400&display=swap');
 @import "./mobile.css" only screen and (min-width:340px);
 @import "./desktop.css" only screen and (min-width:1000px);
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+@import "./setting.css";
